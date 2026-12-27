@@ -1,0 +1,14 @@
+{
+  "model": "gradient_boosting",
+  "threshold": 0.33,
+  "cv_roc_auc": {
+    "logistic_regression": 0.8459,
+    "random_forest": 0.8473,
+    "gradient_boosting": 0.8486
+  },
+  "test_roc_auc": 0.8458,
+  "test_pr_auc": 0.6607,
+  "test_precision": 0.564,
+  "test_recall": 0.754,
+  "test_f1": 0.6453
+}
